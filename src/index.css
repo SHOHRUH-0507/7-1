@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-800 font-sans antialiased;
+  }
+
+  a {
+    @apply text-blue-600 hover:text-blue-700 transition-colors;
+  }
+
+  button {
+    @apply transition ;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-6xl mx-auto px-4;
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium shadow-sm;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-gray-900;
+  }
+
+  .btn-dark {
+    @apply bg-gray-800 text-white hover:bg-blue-700;
+  }
+
+  .btn-outline {
+    @apply border border-gray-300 text-gray-700 hover:bg-gray-100;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition;
+  }
+}
+
+@layer utilities {
+  .center {
+    @apply flex items-center justify-center;
+  }
+
+  .section {
+    @apply py-12;
+  }
+}
